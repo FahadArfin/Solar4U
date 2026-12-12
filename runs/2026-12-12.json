@@ -1,7 +1,7 @@
 {
-  "id": "2026-12-12-1797035480159",
-  "startedAt": "2026-12-12T00:31:20.158Z",
-  "finishedAt": "2026-12-12T00:35:36.562Z",
+  "id": "2026-12-12-1797116833451",
+  "startedAt": "2026-12-12T23:07:13.451Z",
+  "finishedAt": "2026-12-12T23:11:28.423Z",
   "schedule": "Daily at 07:17 UTC",
   "sources": [
     {
@@ -10,8 +10,8 @@
       "url": "https://www.anker.com/anker-solix",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:33:43.155Z",
-      "observations": 210,
+      "checkedAt": "2026-12-12T23:09:37.198Z",
+      "observations": 207,
       "pages": 24,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -21,7 +21,7 @@
       "url": "https://bestsolarbundle.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:34:29.173Z",
+      "checkedAt": "2026-12-12T23:10:23.843Z",
       "observations": 147,
       "pages": 21,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -32,7 +32,7 @@
       "url": "https://bigbattery.com",
       "status": "unavailable",
       "reason": "discovery_http_404",
-      "checkedAt": "2026-12-12T00:34:10.241Z",
+      "checkedAt": "2026-12-12T23:10:04.288Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -43,7 +43,7 @@
       "url": "https://callsun.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:35:01.164Z",
+      "checkedAt": "2026-12-12T23:10:55.143Z",
       "observations": 127,
       "pages": 20,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -54,7 +54,7 @@
       "url": "https://www.currentconnected.com",
       "status": "unavailable",
       "reason": "discovery_http_403",
-      "checkedAt": "2026-12-12T00:31:20.321Z",
+      "checkedAt": "2026-12-12T23:07:13.610Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -65,7 +65,7 @@
       "url": "https://www.dji.com/power-series",
       "status": "unavailable",
       "reason": "fetch failed",
-      "checkedAt": "2026-12-12T00:34:25.083Z",
+      "checkedAt": "2026-12-12T23:10:19.250Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -75,8 +75,8 @@
       "name": "Docan Power",
       "url": "https://www.docanpower.com",
       "status": "unavailable",
-      "reason": "fetch failed",
-      "checkedAt": "2026-12-12T00:35:11.293Z",
+      "reason": "discovery_http_404",
+      "checkedAt": "2026-12-12T23:10:55.660Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -87,7 +87,7 @@
       "url": "https://www.eco-worthy.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:32:51.010Z",
+      "checkedAt": "2026-12-12T23:08:45.061Z",
       "observations": 93,
       "pages": 16,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -98,7 +98,7 @@
       "url": "https://www.ecoflow.com",
       "status": "unavailable",
       "reason": "fetch failed",
-      "checkedAt": "2026-12-12T00:32:15.264Z",
+      "checkedAt": "2026-12-12T23:08:08.657Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -109,8 +109,8 @@
       "url": "https://www.goalzero.com",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:35:23.702Z",
-      "observations": 106,
+      "checkedAt": "2026-12-12T23:11:16.415Z",
+      "observations": 105,
       "pages": 20,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -120,8 +120,8 @@
       "url": "https://gosun.co",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:34:16.801Z",
-      "observations": 46,
+      "checkedAt": "2026-12-12T23:10:10.053Z",
+      "observations": 45,
       "pages": 10,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -131,8 +131,8 @@
       "url": "https://hqsolarpower.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:31:56.273Z",
-      "observations": 94,
+      "checkedAt": "2026-12-12T23:07:50.019Z",
+      "observations": 88,
       "pages": 16,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -142,7 +142,7 @@
       "url": "https://hysolis.com",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:35:36.562Z",
+      "checkedAt": "2026-12-12T23:11:28.423Z",
       "observations": 76,
       "pages": 15,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -151,9 +151,9 @@
       "id": "inverters-r-us",
       "name": "Inverters R Us",
       "url": "https://invertersrus.com",
-      "status": "catalog_not_available",
-      "reason": "catalog_not_advertised",
-      "checkedAt": "2026-12-12T00:31:20.574Z",
+      "status": "unavailable",
+      "reason": "discovery_http_404",
+      "checkedAt": "2026-12-12T23:07:13.950Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -164,7 +164,7 @@
       "url": "https://lionenergy.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:34:24.880Z",
+      "checkedAt": "2026-12-12T23:10:18.816Z",
       "observations": 27,
       "pages": 7,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -175,8 +175,8 @@
       "url": "https://www.litime.com",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:33:34.244Z",
-      "observations": 394,
+      "checkedAt": "2026-12-12T23:09:27.057Z",
+      "observations": 389,
       "pages": 25,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -185,8 +185,8 @@
       "name": "NAZ Solar Electric",
       "url": "https://www.solar-electric.com",
       "status": "unavailable",
-      "reason": "discovery_http_404",
-      "checkedAt": "2026-12-12T00:32:21.225Z",
+      "reason": "discovery_http_403",
+      "checkedAt": "2026-12-12T23:08:14.582Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -197,7 +197,7 @@
       "url": "https://www.orientpower.com",
       "status": "unavailable",
       "reason": "fetch failed",
-      "checkedAt": "2026-12-12T00:34:08.124Z",
+      "checkedAt": "2026-12-12T23:10:01.577Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -208,7 +208,7 @@
       "url": "https://oupes.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:32:36.475Z",
+      "checkedAt": "2026-12-12T23:08:29.380Z",
       "observations": 57,
       "pages": 18,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -219,7 +219,7 @@
       "url": "https://www.pecron.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:32:15.111Z",
+      "checkedAt": "2026-12-12T23:08:08.434Z",
       "observations": 172,
       "pages": 24,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -230,7 +230,7 @@
       "url": "https://portablesun.com",
       "status": "unavailable",
       "reason": "discovery_http_404",
-      "checkedAt": "2026-12-12T00:31:20.707Z",
+      "checkedAt": "2026-12-12T23:07:14.111Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -241,8 +241,8 @@
       "url": "https://powmr.com",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:35:03.784Z",
-      "observations": 75,
+      "checkedAt": "2026-12-12T23:10:58.380Z",
+      "observations": 74,
       "pages": 15,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -252,7 +252,7 @@
       "url": "https://practicalpreppers.com",
       "status": "unavailable",
       "reason": "discovery_http_404",
-      "checkedAt": "2026-12-12T00:33:43.533Z",
+      "checkedAt": "2026-12-12T23:09:37.530Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -263,7 +263,7 @@
       "url": "https://www.redodopower.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:34:07.545Z",
+      "checkedAt": "2026-12-12T23:10:01.093Z",
       "observations": 161,
       "pages": 23,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -274,8 +274,8 @@
       "url": "https://www.renogy.com",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:34:35.088Z",
-      "observations": 425,
+      "checkedAt": "2026-12-12T23:10:28.508Z",
+      "observations": 424,
       "pages": 26,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -285,8 +285,8 @@
       "url": "https://richsolar.com",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:32:20.494Z",
-      "observations": 286,
+      "checkedAt": "2026-12-12T23:08:14.084Z",
+      "observations": 285,
       "pages": 26,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -296,7 +296,7 @@
       "url": "https://www.ruixubattery.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:32:36.592Z",
+      "checkedAt": "2026-12-12T23:08:30.411Z",
       "observations": 51,
       "pages": 10,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -307,7 +307,7 @@
       "url": "https://www.santansolar.com",
       "status": "unavailable",
       "reason": "discovery_http_404",
-      "checkedAt": "2026-12-12T00:32:20.839Z",
+      "checkedAt": "2026-12-12T23:08:14.483Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -318,8 +318,8 @@
       "url": "https://shopsolarkits.com",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:32:19.139Z",
-      "observations": 485,
+      "checkedAt": "2026-12-12T23:08:12.925Z",
+      "observations": 493,
       "pages": 26,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -329,7 +329,7 @@
       "url": "https://signaturesolar.com",
       "status": "catalog_not_available",
       "reason": "catalog_not_advertised",
-      "checkedAt": "2026-12-12T00:31:20.473Z",
+      "checkedAt": "2026-12-12T23:07:13.769Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -340,7 +340,7 @@
       "url": "https://www.us.sokbattery.com",
       "status": "unavailable",
       "reason": "fetch failed",
-      "checkedAt": "2026-12-12T00:33:54.247Z",
+      "checkedAt": "2026-12-12T23:09:47.032Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -351,8 +351,8 @@
       "url": "https://sungoldpower.com",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:33:34.280Z",
-      "observations": 299,
+      "checkedAt": "2026-12-12T23:09:27.494Z",
+      "observations": 298,
       "pages": 26,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     },
@@ -362,7 +362,7 @@
       "url": "https://www.vatrerpower.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:35:21.415Z",
+      "checkedAt": "2026-12-12T23:11:15.382Z",
       "observations": 184,
       "pages": 25,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -373,7 +373,7 @@
       "url": "https://www.wattcycle.com",
       "status": "partial",
       "reason": "Catalog pages limited; observed variants recorded.",
-      "checkedAt": "2026-12-12T00:33:16.776Z",
+      "checkedAt": "2026-12-12T23:09:10.203Z",
       "observations": 184,
       "pages": 25,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -384,7 +384,7 @@
       "url": "https://watts247.com",
       "status": "unavailable",
       "reason": "discovery_http_404",
-      "checkedAt": "2026-12-12T00:31:22.608Z",
+      "checkedAt": "2026-12-12T23:07:15.268Z",
       "observations": 0,
       "pages": 0,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
@@ -395,11 +395,11 @@
       "url": "https://yixiangpower.com",
       "status": "observed",
       "reason": "Public retailer catalog returned prices.",
-      "checkedAt": "2026-12-12T00:33:53.941Z",
+      "checkedAt": "2026-12-12T23:09:46.846Z",
       "observations": 39,
       "pages": 9,
       "coverage": "Bounded catalog search: solar, battery and inverter. This is not a complete store inventory."
     }
   ],
-  "observations": 3738
+  "observations": 3726
 }
